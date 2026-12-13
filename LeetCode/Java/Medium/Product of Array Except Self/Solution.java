@@ -7,8 +7,8 @@ class Solution {
                 if(i!=j){
                     pro*= nums[j];
                 }
-                ans[i]=pro;
             }
+            ans[i]=pro;
         }
         return ans;
     }
