@@ -6,7 +6,7 @@ class Solution {
             for(int j=0;j<=nums.length-1;j++){
                 if(i!=j){
                     pro*= nums[j];
-                }
+                }a
             }
             ans[i]=pro;
         }
